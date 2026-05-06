@@ -1,0 +1,529 @@
+/* =============================================================================
+TechMart Liberia — visibility-fix.css (Final Version)
+Link this LAST in all HTML pages, after styles.css and upgrade.css
+============================================================================= */
+
+/* ── Body background ──────────────────────────────────────────────────────── */
+body {
+    background: linear-gradient(150deg, #fffdf5 0%, #fefae8 40%, #fff8e1 70%, #fffdf5 100%) !important;
+    background-size: 300% 300% !important;
+    animation: bgBreath 18s ease infinite !important;
+    color: #1a1a1a !important;
+}
+
+@keyframes bgBreath {
+    0% {
+        background-position: 0% 50%;
+    }
+
+    50% {
+        background-position: 100% 50%;
+    }
+
+    100% {
+        background-position: 0% 50%;
+    }
+}
+
+/* ── General text ─────────────────────────────────────────────────────────── */
+h1,
+h2,
+h3,
+h4,
+h5,
+h6 {
+    color: #0a0a0a !important;
+}
+
+p {
+    color: #2a2a2a !important;
+}
+
+li {
+    color: #2a2a2a !important;
+}
+
+label {
+    color: #1a1a1a !important;
+}
+
+.sub-heading {
+    color: #555555 !important;
+}
+
+/* ══════════════════════════════════════════════════════════════════════════
+HEADER
+══════════════════════════════════════════════════════════════════════════ */
+.header {
+    background-color: rgba(255, 253, 245, 0.97) !important;
+    backdrop-filter: blur(16px) !important;
+}
+
+.header .brand strong {
+    color: #0a0a0a !important;
+}
+
+.nav a {
+    color: #1a1a1a !important;
+}
+
+.nav a:hover,
+.nav a.active,
+.nav a[aria-current=“page”] {
+    color: #d4af37 !important;
+}
+
+.menu-toggle .bar {
+    background: #1a1a1a !important;
+}
+
+/* ══════════════════════════════════════════════════════════════════════════
+TOP BAR — dark bg, white text
+══════════════════════════════════════════════════════════════════════════ */
+.top-bar {
+    background-color: #111111 !important;
+}
+
+.top-bar * {
+    color: rgba(255, 255, 255, 0.88) !important;
+}
+
+.top-left i,
+.top-right i {
+    color: #f9b700 !important;
+}
+
+.top-right a:hover {
+    color: #f9b700 !important;
+}
+
+/* ══════════════════════════════════════════════════════════════════════════
+HERO — white text over dark overlay
+══════════════════════════════════════════════════════════════════════════ */
+.hero-content,
+.hero-content h1,
+.hero-content h2,
+.hero-content p,
+.hero-content span,
+.hero-content .hero-summary,
+.hero-content .kicker,
+.hero-content .hero-badge {
+    color: #ffffff !important;
+    text-shadow: 0 2px 10px rgba(0, 0, 0, 0.4) !important;
+}
+
+.about-hero .hero-content h1,
+.about-hero .hero-content p,
+.about-hero .hero-content span {
+    color: #ffffff !important;
+}
+
+.banner-overlay h1,
+.banner-overlay p {
+    color: #ffffff !important;
+    text-shadow: 0 2px 12px rgba(0, 0, 0, 0.5) !important;
+}
+
+.hero-actions .cta {
+    color: #111 !important;
+    background: #f9b700 !important;
+}
+
+.hero-actions .ghost {
+    color: #ffffff !important;
+    border-color: #ffffff !important;
+}
+
+.hero-actions .ghost:hover {
+    color: #111 !important;
+    background: #ffffff !important;
+}
+
+/* ══════════════════════════════════════════════════════════════════════════
+WHY CARDS
+══════════════════════════════════════════════════════════════════════════ */
+.why-card {
+    background: #ffffff !important;
+    box-shadow: 0 6px 28px rgba(0, 0, 0, 0.08) !important;
+}
+
+.why-card h3 {
+    color: #0a0a0a !important;
+}
+
+.why-card p {
+    color: #333333 !important;
+}
+
+.why-card .icon,
+.why-card i {
+    color: #d4af37 !important;
+}
+
+/* ══════════════════════════════════════════════════════════════════════════
+ABOUT SECTION + CARDS (index.html)
+══════════════════════════════════════════════════════════════════════════ */
+.about {
+    background: rgba(249, 249, 249, 0.6) !important;
+}
+
+.about h2 {
+    color: #0a0a0a !important;
+}
+
+.about-card {
+    background: #ffffff !important;
+    box-shadow: 0 6px 28px rgba(0, 0, 0, 0.08) !important;
+}
+
+.about-card h3 {
+    color: #0a0a0a !important;
+}
+
+.about-card p {
+    color: #333333 !important;
+}
+
+.about-card .icon,
+.about-card i {
+    color: #d4af37 !important;
+}
+
+/* ══════════════════════════════════════════════════════════════════════════
+SERVICE CARDS (slider + grid)
+══════════════════════════════════════════════════════════════════════════ */
+.service-card {
+    background: #ffffff !important;
+    box-shadow: 0 6px 28px rgba(0, 0, 0, 0.08) !important;
+}
+
+.service-card h3,
+.service-card h4 {
+    color: #0a0a0a !important;
+}
+
+.service-card p {
+    color: #333333 !important;
+}
+
+.service-card i {
+    color: #d4af37 !important;
+}
+
+.service-card .read-more {
+    color: #d4af37 !important;
+}
+
+.service-badge {
+    background: #d4af37 !important;
+    color: #0a0a0a !important;
+}
+
+/* ══════════════════════════════════════════════════════════════════════════
+SERVICES PAGE
+══════════════════════════════════════════════════════════════════════════ */
+.services h2 {
+    color: #0a0a0a !important;
+}
+
+.services .sub-heading {
+    color: #555555 !important;
+}
+
+/* Expertise — has its own dark bg */
+.expertise .expertise-bg {
+    background: linear-gradient(135deg, #111 0%, #1e3a5f 100%) !important;
+}
+
+.expertise-content h2 {
+    color: #ffffff !important;
+}
+
+.expertise-content p,
+.expertise-content .sub-heading {
+    color: rgba(255, 255, 255, 0.8) !important;
+}
+
+/* What Makes Us Different */
+.what-different h2 {
+    color: #0a0a0a !important;
+}
+
+.what-different .sub-heading {
+    color: #555555 !important;
+}
+
+.different-card {
+    background: #ffffff !important;
+    box-shadow: 0 5px 20px rgba(0, 0, 0, 0.07) !important;
+}
+
+.different-card h3 {
+    color: #0a0a0a !important;
+}
+
+.different-card p {
+    color: #444444 !important;
+}
+
+.different-card i {
+    color: #d4af37 !important;
+}
+
+/* ══════════════════════════════════════════════════════════════════════════
+NEED HELP BAR — gold bg, dark text
+══════════════════════════════════════════════════════════════════════════ */
+.need-help {
+    background: #f9b700 !important;
+}
+
+.need-help p,
+.need-help span,
+.need-help-inner p {
+    color: #111111 !important;
+}
+
+.need-help i {
+    color: #111111 !important;
+}
+
+/* ══════════════════════════════════════════════════════════════════════════
+TESTIMONIALS
+══════════════════════════════════════════════════════════════════════════ */
+.client-feedback {
+    background: rgba(249, 249, 249, 0.65) !important;
+}
+
+.client-feedback h2 {
+    color: #0a0a0a !important;
+}
+
+.testimonial-card {
+    background: #ffffff !important;
+    box-shadow: 0 6px 24px rgba(0, 0, 0, 0.08) !important;
+}
+
+.testimonial-card p {
+    color: #2a2a2a !important;
+}
+
+.testimonial-card h4 {
+    color: #d4af37 !important;
+}
+
+/* ══════════════════════════════════════════════════════════════════════════
+LEADERSHIP / TEAM
+══════════════════════════════════════════════════════════════════════════ */
+.leadership {
+    background: rgba(249, 249, 249, 0.65) !important;
+}
+
+.leadership h2 {
+    color: #0a0a0a !important;
+}
+
+.team-member {
+    background: #ffffff !important;
+    box-shadow: 0 4px 18px rgba(0, 0, 0, 0.09) !important;
+}
+
+.team-member h4 {
+    color: #0a0a0a !important;
+}
+
+.team-member p {
+    color: #666666 !important;
+}
+
+.team-member .team-bio {
+    color: #444444 !important;
+}
+
+/* ══════════════════════════════════════════════════════════════════════════
+ABOUT PAGE — Mission, Values, Process
+══════════════════════════════════════════════════════════════════════════ */
+.mission-values h2,
+.mission h2,
+.core-values h2 {
+    color: #0a0a0a !important;
+}
+
+.mission p,
+.core-values p,
+.mission-values p {
+    color: #2a2a2a !important;
+}
+
+.value-card {
+    background: #ffffff !important;
+    box-shadow: 0 6px 20px rgba(0, 0, 0, 0.08) !important;
+}
+
+.value-card h3 {
+    color: #0a0a0a !important;
+}
+
+.value-card p {
+    color: #444444 !important;
+}
+
+.value-card i {
+    color: #d4af37 !important;
+}
+
+.development-process h2 {
+    color: #0a0a0a !important;
+}
+
+.development-process .sub-heading {
+    color: #555 !important;
+}
+
+.process-card {
+    background: #ffffff !important;
+    box-shadow: 0 6px 20px rgba(0, 0, 0, 0.08) !important;
+}
+
+.process-card h3 {
+    color: #0a0a0a !important;
+}
+
+.process-card p {
+    color: #444444 !important;
+}
+
+.process-card i {
+    color: #d4af37 !important;
+}
+
+.why h2 {
+    color: #0a0a0a !important;
+}
+
+.why .sub-heading {
+    color: #555555 !important;
+}
+
+/* ══════════════════════════════════════════════════════════════════════════
+FINAL CTA — dark bg, white text
+══════════════════════════════════════════════════════════════════════════ */
+.final-cta {
+    background: #111111 !important;
+    border-radius: 15px !important;
+}
+
+.final-cta h2 {
+    color: #ffffff !important;
+}
+
+.final-cta p {
+    color: rgba(255, 255, 255, 0.85) !important;
+}
+
+.final-cta .cta {
+    color: #111 !important;
+    background: #f9b700 !important;
+}
+
+/* ══════════════════════════════════════════════════════════════════════════
+CONTACT PAGE
+══════════════════════════════════════════════════════════════════════════ */
+.contact-form h2,
+.contact-info h2,
+.contact-info h3 {
+    color: #0a0a0a !important;
+}
+
+.contact-form p,
+.contact-info p {
+    color: #2a2a2a !important;
+}
+
+.contact-info i {
+    color: #d4af37 !important;
+}
+
+.form-group label {
+    color: #1a1a1a !important;
+}
+
+.form-group input,
+.form-group textarea {
+    background: #ffffff !important;
+    color: #1a1a1a !important;
+    border: 1.5px solid #ddd !important;
+}
+
+.form-group input::placeholder,
+.form-group textarea::placeholder {
+    color: #aaaaaa !important;
+}
+
+.form-group input:focus,
+.form-group textarea:focus {
+    border-color: #d4af37 !important;
+    outline: none !important;
+}
+
+.contact-social a {
+    color: #d4af37 !important;
+}
+
+/* ══════════════════════════════════════════════════════════════════════════
+FOOTER — dark bg, white text
+══════════════════════════════════════════════════════════════════════════ */
+.footer {
+    background-color: #111111 !important;
+}
+
+.footer h4 {
+    color: #f9b700 !important;
+}
+
+.footer p {
+    color: rgba(255, 255, 255, 0.75) !important;
+}
+
+.footer li {
+    color: rgba(255, 255, 255, 0.7) !important;
+}
+
+.footer-summary {
+    color: rgba(255, 255, 255, 0.7) !important;
+}
+
+.footer-bottom {
+    color: rgba(255, 255, 255, 0.5) !important;
+}
+
+.footer-social a {
+    color: #d4af37 !important;
+}
+
+.footer-social a:hover {
+    color: #f9b700 !important;
+}
+
+.newsletter-form input[type=“email”] {
+    background: rgba(255, 255, 255, 0.1) !important;
+    color: #ffffff !important;
+    border: 1px solid rgba(212, 175, 55, 0.4) !important;
+    border-radius: 25px !important;
+}
+
+.newsletter-form input::placeholder {
+    color: rgba(255, 255, 255, 0.4) !important;
+}
+
+.newsletter-form button {
+    background: #f9b700 !important;
+    color: #111 !important;
+}
+
+/* ══════════════════════════════════════════════════════════════════════════
+SCROLL TO TOP BUTTON
+══════════════════════════════════════════════════════════════════════════ */
+.scroll-top-btn {
+    background: linear-gradient(135deg, #d4af37, #f0c93a) !important;
+    color: #0a0a0a !important;
+}

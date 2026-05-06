@@ -1,0 +1,220 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <title>Contact Us | TechMart Liberia</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="description"
+        content="Get in touch with TechMart Liberia for digital solutions, IT services, and business technology support.">
+
+    <link rel="stylesheet" href="CSS/styles.css">
+    <link rel="stylesheet" href="CSS/home.css">
+    <link rel="stylesheet" href="CSS/upgrade.css">
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600&display=swap">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+
+</head>
+
+<body>
+    <canvas id="particles"></canvas>
+
+
+    <div class="top-bar">
+        <div class="top-bar-inner">
+            <div class="top-left">
+                <i class="fas fa-envelope"></i> info@techmartliberia.com
+                <span class="divider">|</span>
+                <i class="fas fa-clock"></i> Mon - Sat: 8AM - 4PM
+            </div>
+            <div class="top-right">
+                <a href="https://www.linkedin.com/in/techmart-liberia-88b515408/"><i class="fab fa-linkedin-in"></i></a>
+                 <a href="http://www.facebook.com/TechMart%20Liberia" target="_blank"><i
+                        class="fab fa-facebook-f"></i></a>
+                <a href="https://x.com/L78887Liberia" target="_blank"><i class="fab fa-twitter"></i></a>
+                <a href="https://www.youtube.com/channel/UCgR-xEqyBv65PVW1zuJhSUA" target="_blank"><i class="fas fa-youtube"></i></a>
+                <!-- FIX 2: Removed extra double-quote after target="_blank" and fixed broken class/icon attributes -->
+                <a href="https://wa.me/231888806060" class="whatsapp-float" target="_blank"><i
+                        class="fab fa-whatsapp"></i></a>
+            </div>
+        </div>
+    </div>
+
+
+    <header class="header">
+        <a class="brand" href="index.html">
+            <img src="Images/logo.png" alt="TechMart Logo" class="logo">
+            <strong>TechMart Liberia</strong>
+        </a>
+        <nav class="nav">
+            <a href="index.html">Home</a>
+            <a href="about.html">About</a>
+            <a href="service.html">Services</a>
+            <a href="contact.html" class="active">Contact</a>
+        </nav>
+    </header>
+
+
+    <section class="contact-banner">
+        <img src="Images/contact.jpg" alt="Contact TechMart Liberia"
+            style="width:100%; height:400px; object-fit:cover;">
+        <div class="banner-overlay">
+            <h1>We are ready to help your business grow with the right technology solutions.</h1>
+        </div>
+    </section>
+
+
+    <section class="contact container">
+        <div class="contact-grid">
+
+             <div class="contact-form">
+                <h2>Get in Touch</h2>
+                <p>Fill out the form below and our team will respond as soon as possible.</p>
+                <form id="contactForm" action="https://formsubmit.co/your@email.com" method="POST">
+
+                    <input type="hidden" name="_subject" value="New Contact Message - TechMart Liberia">
+                    <input type="hidden" name="_captcha" value="false">
+
+
+                    <input type="text" name="_honey" style="display:none">
+
+                    <div class="form-group">
+                        <label for="name">Full Name</label>
+                        <input type="text" id="name" name="name" placeholder="Your full name" required>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="email">Email Address</label>
+                        <input type="email" id="email" name="email" placeholder="Your email address" required>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="phone">Phone Number</label>
+                        <input type="tel" id="phone" name="phone" placeholder="Your phone number">
+                    </div>
+
+                    <div class="form-group">
+                        <label for="message">Message</label>
+                        <textarea id="message" name="message" rows="6" placeholder="Write your message here..."
+                            required></textarea>
+                    </div>
+
+                    <button type="submit" class="cta">Send Message</button>
+                    <p id="formStatus" style="margin-top:15px; font-weight:600;"></p>
+                </form>
+        </div>
+
+
+        <div class="contact-info">
+            <h2>Our Office</h2>
+            <p><i class="fas fa-map-marker-alt"></i> Duport road, Monrovia, Liberia</p>
+            <p><i class="fas fa-phone-alt"></i> +231 88 880 6060</p>
+            <p><i class="fas fa-envelope"></i> info@techmartliberia.com</p>
+
+            <h3>Follow Us</h3>
+            <div class="contact-social">
+                <a href="http://www.facebook.com/TechMart Liberia" target="_blank"><i class="fab fa-facebook-f"></i></a>
+                <a href="#"><i class="fab fa-twitter"></i></a>
+                <a href="#"><i class="fab fa-linkedin-in"></i></a>
+                <a href="https://wa.me/231888806060" class="whatsapp-float" target="_blank"><i
+                        class="fab fa-whatsapp"></i></a>
+            </div>
+
+
+            <div class="contact-map">
+                <iframe src="https://maps.google.com/maps?q=Monrovia%20Liberia&t=&z=13&ie=UTF8&iwloc=&output=embed"
+                    width="100%" height="400" style="border:0;" allowfullscreen="" loading="lazy"></iframe>
+            </div>
+        </div>
+
+        </div>
+    </section>
+
+
+    <section class="final-cta fade container">
+        <h2>Ready to Start Your Project?</h2>
+        <p>Tell us what you want to build and we will guide you to the perfect technology solution.</p>
+        <a href="contact.html" class="cta">Contact Us</a>
+    </section>
+
+
+    <footer class="footer">
+        <div class="footer-top container">
+            <div class="footer-left">
+                <div class="brand-footer">
+                    <img src="Images/logo.png" alt="TechMart Logo" class="logo">
+                    <strong>TechMart Liberia</strong>
+                </div>
+                <p class="footer-summary">
+                    TechMart Liberia provides innovative tech solutions and exceptional services to help businesses
+                    thrive.
+                </p>
+                <div class="footer-social">
+                    <a href="http://www.facebook.com/TechMart%20Liberia" target="_blank"><i
+                            class="fab fa-facebook-f"></i></a>
+                    <a href="#"><i class="fab fa-twitter"></i></a>
+                    <a href="https://www.linkedin.com/in/techmart-liberia-88b515408/"><i class="fab fa-linkedin-in"></i></a>
+                    <a href="https://wa.me/231888806060" class="whatsapp-float" target="_blank"><i
+                            class="fab fa-whatsapp"></i></a>
+                </div>
+            </div>
+            <div class="footer-middle">
+                <h4>Our Services</h4>
+                <ul>
+                    <li>Web Development</li>
+                    <li>Mobile Apps</li>
+                    <li>IT Consulting</li>
+                    <li>Cloud Solutions</li>
+                    <li>Digital Marketing</li>
+                </ul>
+            </div>
+            <div class="footer-right">
+                <h4>Subscribe to our Newsletter</h4>
+                <form class="newsletter-form">
+                    <input type="email" placeholder="Enter your email" required>
+                    <button type="submit">Subscribe</button>
+                </form>
+            </div>
+        </div>
+        <div class="footer-bottom">&copy; 2026 TechMart Liberia. All rights reserved.</div>
+    </footer>
+
+
+    <script>
+        const form = document.getElementById("contactForm");
+        const status = document.getElementById("formStatus");
+
+        form.addEventListener("submit", async function (e) {
+            e.preventDefault();
+
+            const data = new FormData(form);
+
+            fetch(form.action, {
+                method: form.method,
+                body: data,
+                headers: { 'Accept': 'application/json' }
+            }).then(response => {
+                if (response.ok) {
+                    status.innerHTML = "✅ Message sent successfully. We will contact you soon.";
+                    status.style.color = "green";
+                    form.reset();
+                } else {
+                    response.json().then(() => {
+                        status.innerHTML = "❌ Something went wrong. Please try again.";
+                        status.style.color = "red";
+                    });
+                }
+            }).catch(() => {
+                status.innerHTML = "❌ Network error. Please try again later.";
+                status.style.color = "red";
+            });
+        });
+    </script>
+
+    <script src="js/scroll.js"></script>
+    <script src="js/nav.js"></script>
+    <script src="js/particles.js"></script>
+    <script src="js/slider.js"></script>
+</body>
+
+</html>

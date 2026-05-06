@@ -1,0 +1,753 @@
+/* =============================================================================
+about-page.css — TechMart Liberia
+Complete standalone styles for about.html
+Replace ALL other extra CSS files on this page.
+
+Link order in about.html:
+
+   <link rel="stylesheet" href="CSS/styles.css">
+   <link rel="stylesheet" href="CSS/about-page.css">
+   ============================================================================= */
+
+/* FIX: @import must appear at the very top of the file, before any rules */
+@import url(‘https://fonts.googleapis.com/css2?family=Syne:wght@600;700;800&family=DM+Sans:ital,wght@0,300;0,400;0,500;1,300&display=swap’);
+
+/* ══════════════════════════════════════════════════════════════════════════
+BODY & BACKGROUND
+══════════════════════════════════════════════════════════════════════════ */
+body {
+    background: linear-gradient(150deg, #fffdf5 0%, #fefae8 40%, #fff8e1 70%, #fffdf5 100%) !important;
+    background-size: 300% 300% !important;
+    animation: aboutBgBreath 18s ease infinite !important;
+    color: #1a1a1a !important;
+    font-family: ‘DM Sans’, sans-serif !important;
+}
+
+@keyframes aboutBgBreath {
+    0% {
+        background-position: 0% 50%;
+    }
+
+    50% {
+        background-position: 100% 50%;
+    }
+
+    100% {
+        background-position: 0% 50%;
+    }
+
+
+}
+
+/* ══════════════════════════════════════════════════════════════════════════
+GLOBAL TEXT
+══════════════════════════════════════════════════════════════════════════ */
+h1,
+h2,
+h3,
+h4,
+h5,
+h6 {
+    color: #0a0a0a;
+}
+
+p {
+    color: #333;
+}
+
+li {
+    color: #333;
+}
+
+.sub-heading {
+    color: #666 !important;
+}
+
+/* ══════════════════════════════════════════════════════════════════════════
+TOP BAR
+══════════════════════════════════════════════════════════════════════════ */
+.top-bar {
+    background: #111 !important;
+}
+
+.top-bar,
+.top-bar * {
+    color: rgba(255, 255, 255, 0.88) !important;
+}
+
+.top-left i,
+.top-right i {
+    color: #f9b700 !important;
+}
+
+.top-right a:hover {
+    color: #f9b700 !important;
+}
+
+/* ══════════════════════════════════════════════════════════════════════════
+HEADER
+══════════════════════════════════════════════════════════════════════════ */
+.header {
+    background: rgba(255, 253, 245, 0.97) !important;
+    backdrop-filter: blur(16px) !important;
+    transition: transform 0.35s ease, box-shadow 0.3s ease !important;
+}
+
+.header.header-hidden {
+    transform: translateY(-100%) !important;
+}
+
+.header.scrolled {
+    box-shadow: 0 4px 24px rgba(212, 175, 55, 0.15) !important;
+}
+
+.header .brand strong {
+    color: #0a0a0a !important;
+}
+
+.nav a {
+    color: #1a1a1a !important;
+    font-family: ‘Syne’, sans-serif !important;
+    font-weight: 600 !important;
+}
+
+.nav a:hover,
+.nav a.active {
+    color: #d4af37 !important;
+}
+
+.menu-toggle .bar {
+    background: #1a1a1a !important;
+}
+
+/* ══════════════════════════════════════════════════════════════════════════
+ABOUT HERO — Bold, left-aligned, corporate
+══════════════════════════════════════════════════════════════════════════ */
+.hero.about-hero {
+    min-height: 90vh !important;
+    display: flex !important;
+    align-items: center !important;
+    justify-content: flex-start !important;
+    padding: 0 !important;
+    height: auto !important;
+}
+
+.hero.about-hero .hero-overlay {
+    background: linear-gradient(115deg,
+            rgba(0, 0, 0, 0.88) 0%,
+            rgba(0, 0, 0, 0.6) 55%,
+            rgba(212, 175, 55, 0.12) 100%) !important;
+}
+
+.hero.about-hero .hero-content {
+    text-align: left !important;
+    padding-left: 6vw !important;
+    padding-right: 4vw !important;
+    max-width: 750px !important;
+    margin: 0 !important;
+    color: #fff !important;
+}
+
+/* Gold vertical bar */
+.hero.about-hero .hero-content::before {
+    content: “”;
+    display: block;
+    width: 4px;
+    height: 56px;
+    background: #d4af37;
+    border-radius: 2px;
+    margin-bottom: 24px;
+}
+
+.hero.about-hero .hero-badge {
+    font-family: ‘Syne’, sans-serif !important;
+    font-size: 0.68rem !important;
+    font-weight: 800 !important;
+    letter-spacing: 0.24em !important;
+    text-transform: uppercase !important;
+    background: #d4af37 !important;
+    color: #000 !important;
+    border-radius: 3px !important;
+    padding: 6px 16px !important;
+    display: inline-block !important;
+    margin-bottom: 20px !important;
+    box-shadow: none !important;
+    text-shadow: none !important;
+}
+
+.hero.about-hero .hero-content h1 {
+    font-family: ‘Syne’, sans-serif !important;
+    font-size: clamp(2.6rem, 6vw, 5rem) !important;
+    font-weight: 800 !important;
+    line-height: 1.02 !important;
+    letter-spacing: -0.03em !important;
+    color: #fff !important;
+    text-shadow: none !important;
+    margin-bottom: 22px !important;
+}
+
+.hero.about-hero .hero-content p,
+.hero.about-hero .hero-content .hero-summary {
+    font-family: ‘DM Sans’, sans-serif !important;
+    font-size: clamp(0.95rem, 1.6vw, 1.1rem) !important;
+    font-weight: 300 !important;
+    color: rgba(255, 255, 255, 0.82) !important;
+    line-height: 1.85 !important;
+    max-width: 520px !important;
+    margin-bottom: 36px !important;
+    text-shadow: none !important;
+}
+
+.hero.about-hero .hero-actions {
+    display: flex !important;
+    gap: 14px !important;
+    flex-wrap: wrap !important;
+}
+
+.hero.about-hero .hero-actions .cta {
+    background: #d4af37 !important;
+    color: #000 !important;
+    border-radius: 4px !important;
+    font-family: ‘Syne’, sans-serif !important;
+    font-weight: 800 !important;
+    font-size: 0.8rem !important;
+    letter-spacing: 0.1em !important;
+    text-transform: uppercase !important;
+    padding: 14px 32px !important;
+    box-shadow: 0 4px 20px rgba(212, 175, 55, 0.4) !important;
+    border: none !important;
+}
+
+.hero.about-hero .hero-actions .ghost {
+    background: transparent !important;
+    color: #fff !important;
+    border: 2px solid rgba(255, 255, 255, 0.5) !important;
+    border-radius: 4px !important;
+    font-family: ‘Syne’, sans-serif !important;
+    font-weight: 700 !important;
+    font-size: 0.8rem !important;
+    letter-spacing: 0.1em !important;
+    text-transform: uppercase !important;
+    padding: 13px 30px !important;
+}
+
+/* ══════════════════════════════════════════════════════════════════════════
+MISSION & VALUES
+══════════════════════════════════════════════════════════════════════════ */
+.mission-values {
+    padding: 90px 0;
+    margin: 0 !important;
+}
+
+/* Mission box — jet black */
+.mission-values .mission {
+    background: #0a0a0a !important;
+    border-radius: 6px !important;
+    padding: 44px 40px !important;
+    position: relative !important;
+    overflow: hidden !important;
+}
+
+.mission-values .mission::before {
+    content: “” !important;
+    position: absolute !important;
+    top: 0;
+    left: 0 !important;
+    width: 4px;
+    height: 100% !important;
+    background: linear-gradient(180deg, #d4af37, #f0c93a 60%, transparent) !important;
+}
+
+.mission-values .mission h2 {
+    font-family: ‘Syne’, sans-serif !important;
+    font-weight: 800 !important;
+    color: #fff !important;
+    margin-bottom: 18px !important;
+    display: flex !important;
+    align-items: center !important;
+    gap: 10px !important;
+}
+
+.mission-values .mission h2 i {
+    color: #d4af37 !important;
+}
+
+.mission-values .mission p {
+    color: rgba(255, 255, 255, 0.78) !important;
+    line-height: 1.85 !important;
+}
+
+/* Core values heading */
+.mission-values .core-values h2 {
+    font-family: ‘Syne’, sans-serif !important;
+    font-weight: 800 !important;
+    color: #0a0a0a !important;
+    margin-bottom: 18px !important;
+    display: flex !important;
+    align-items: center !important;
+    gap: 10px !important;
+}
+
+.mission-values .core-values h2 i {
+    color: #d4af37 !important;
+}
+
+/* Value cards — gold top border, left aligned */
+.value-card {
+    background: #fff !important;
+    border: 1px solid #e8e0cc !important;
+    border-top: 3px solid #d4af37 !important;
+    border-radius: 6px !important;
+    padding: 28px 20px !important;
+    text-align: left !important;
+    box-shadow: 0 4px 18px rgba(0, 0, 0, 0.06) !important;
+    transition: transform 0.3s, box-shadow 0.3s !important;
+}
+
+.value-card:hover {
+    transform: translateY(-6px) !important;
+    box-shadow: 0 14px 40px rgba(0, 0, 0, 0.1) !important;
+}
+
+.value-card i {
+    font-size: 1.6rem !important;
+    color: #d4af37 !important;
+    margin-bottom: 12px !important;
+    display: block !important;
+}
+
+.value-card h3 {
+    font-family: ‘Syne’, sans-serif !important;
+    font-size: 0.95rem !important;
+    font-weight: 800 !important;
+    color: #0a0a0a !important;
+    text-transform: uppercase !important;
+    letter-spacing: 0.07em !important;
+    margin-bottom: 10px !important;
+}
+
+.value-card p {
+    font-size: 0.88rem !important;
+    color: #555 !important;
+    line-height: 1.7 !important;
+}
+
+/* ══════════════════════════════════════════════════════════════════════════
+DEVELOPMENT PROCESS — dark section
+══════════════════════════════════════════════════════════════════════════ */
+.development-process {
+    background: #0a0a0a !important;
+    padding: 80px 20px !important;
+    margin: 60px 0 !important;
+    border-radius: 8px !important;
+    text-align: center !important;
+}
+
+.development-process h2 {
+    font-family: ‘Syne’, sans-serif !important;
+    font-size: clamp(1.8rem, 3vw, 2.4rem) !important;
+    font-weight: 800 !important;
+    color: #fff !important;
+    letter-spacing: -0.02em !important;
+    margin-bottom: 10px !important;
+}
+
+.development-process .sub-heading {
+    color: rgba(255, 255, 255, 0.5) !important;
+    margin-bottom: 40px !important;
+}
+
+.process-grid {
+    counter-reset: step;
+}
+
+.process-card {
+    background: #141414 !important;
+    border: 1px solid rgba(212, 175, 55, 0.18) !important;
+    border-radius: 6px !important;
+    padding: 36px 28px !important;
+    text-align: left !important;
+    box-shadow: none !important;
+    position: relative !important;
+    transition: border-color 0.3s, transform 0.3s !important;
+    max-width: 100% !important;
+}
+
+.process-card::after {
+    content: “0” counter(step);
+    counter-increment: step;
+    position: absolute;
+    top: 18px;
+    right: 22px;
+    font-family: ‘Syne’, sans-serif;
+    font-size: 3rem;
+    font-weight: 800;
+    color: rgba(212, 175, 55, 0.1);
+    line-height: 1;
+}
+
+.process-card:hover {
+    border-color: rgba(212, 175, 55, 0.55) !important;
+    transform: translateY(-5px) !important;
+}
+
+.process-card i {
+    font-size: 1.8rem !important;
+    color: #d4af37 !important;
+    margin-bottom: 16px !important;
+    display: block !important;
+}
+
+.process-card h3 {
+    font-family: ‘Syne’, sans-serif !important;
+    font-size: 1.05rem !important;
+    font-weight: 800 !important;
+    color: #fff !important;
+    margin-bottom: 12px !important;
+}
+
+.process-card p {
+    font-size: 0.88rem !important;
+    color: rgba(255, 255, 255, 0.6) !important;
+    line-height: 1.75 !important;
+}
+
+/* ══════════════════════════════════════════════════════════════════════════
+WHY TECHMART — gold left border cards
+══════════════════════════════════════════════════════════════════════════ */
+.why {
+    padding: 80px 20px !important;
+    background: transparent !important;
+    text-align: center !important;
+}
+
+.why h2 {
+    font-family: ‘Syne’, sans-serif !important;
+    font-size: clamp(1.8rem, 3vw, 2.4rem) !important;
+    font-weight: 800 !important;
+    color: #0a0a0a !important;
+    margin-bottom: 10px !important;
+}
+
+.why .sub-heading {
+    color: #666 !important;
+    margin-bottom: 50px !important;
+}
+
+.why-card {
+    background: #fff !important;
+    border: 1px solid #eee !important;
+    border-left: 4px solid #d4af37 !important;
+    border-radius: 6px !important;
+    padding: 28px 22px !important;
+    text-align: left !important;
+    box-shadow: 0 4px 16px rgba(0, 0, 0, 0.05) !important;
+    transition: transform 0.3s, box-shadow 0.3s !important;
+}
+
+.why-card:hover {
+    transform: translateY(-6px) !important;
+    box-shadow: 0 14px 36px rgba(0, 0, 0, 0.1) !important;
+}
+
+.why-card i,
+.why-card .icon {
+    font-size: 1.8rem !important;
+    color: #d4af37 !important;
+    margin-bottom: 14px !important;
+    display: block !important;
+}
+
+.why-card h3 {
+    font-family: ‘Syne’, sans-serif !important;
+    font-size: 0.95rem !important;
+    font-weight: 800 !important;
+    color: #0a0a0a !important;
+    text-transform: uppercase !important;
+    letter-spacing: 0.07em !important;
+    margin-bottom: 10px !important;
+}
+
+.why-card p {
+    font-size: 0.88rem !important;
+    color: #555 !important;
+    line-height: 1.7 !important;
+}
+
+/* ══════════════════════════════════════════════════════════════════════════
+LEADERSHIP TEAM — corporate profile cards
+══════════════════════════════════════════════════════════════════════════ */
+.team {
+    padding: 80px 20px !important;
+    background: transparent !important;
+    text-align: center !important;
+}
+
+.team h2 {
+    font-family: ‘Syne’, sans-serif !important;
+    font-size: clamp(1.8rem, 3vw, 2.4rem) !important;
+    font-weight: 800 !important;
+    color: #0a0a0a !important;
+    margin-bottom: 40px !important;
+}
+
+.team-member {
+    background: #fff !important;
+    border-radius: 6px !important;
+    border: 1px solid #eee !important;
+    border-bottom: 4px solid #d4af37 !important;
+    overflow: hidden !important;
+    box-shadow: 0 6px 24px rgba(0, 0, 0, 0.07) !important;
+    transition: transform 0.3s, box-shadow 0.3s !important;
+}
+
+.team-member:hover {
+    transform: translateY(-8px) !important;
+    box-shadow: 0 18px 50px rgba(0, 0, 0, 0.13) !important;
+}
+
+.team-member img {
+    width: 100% !important;
+    height: 280px !important;
+    object-fit: cover !important;
+    object-position: center top !important;
+    border-radius: 0 !important;
+    margin-bottom: 0 !important;
+    filter: grayscale(20%) !important;
+    transition: filter 0.4s !important;
+}
+
+.team-member:hover img {
+    filter: grayscale(0%) !important;
+}
+
+.team-member h4 {
+    font-family: ‘Syne’, sans-serif !important;
+    font-size: 1.05rem !important;
+    font-weight: 800 !important;
+    color: #0a0a0a !important;
+    padding: 20px 18px 4px !important;
+    margin: 0 !important;
+}
+
+.team-member p {
+    color: #d4af37 !important;
+    font-size: 0.82rem !important;
+    font-weight: 600 !important;
+    text-transform: uppercase !important;
+    letter-spacing: 0.1em !important;
+    padding: 0 18px 6px !important;
+}
+
+.team-member .team-bio {
+    font-size: 0.86rem !important;
+    color: #555 !important;
+    padding: 6px 18px 24px !important;
+    line-height: 1.7 !important;
+    font-weight: 400 !important;
+    text-transform: none !important;
+    letter-spacing: normal !important;
+    /* FIX: Removed duplicate color: #555 declaration */
+}
+
+/* ══════════════════════════════════════════════════════════════════════════
+FINAL CTA — About page: left-aligned dark box with gold bar
+══════════════════════════════════════════════════════════════════════════ */
+.final-cta {
+    background: #0a0a0a !important;
+    border-left: 5px solid #d4af37 !important;
+    border-bottom: none !important;
+    border-top: none !important;
+    border-right: none !important;
+    border-radius: 6px !important;
+    padding: 60px 48px !important;
+    text-align: left !important;
+    display: block !important;
+    margin-bottom: 80px !important;
+}
+
+.final-cta h2 {
+    font-family: ‘Syne’, sans-serif !important;
+    font-size: clamp(1.8rem, 3vw, 2.6rem) !important;
+    font-weight: 800 !important;
+    color: #fff !important;
+    margin-bottom: 12px !important;
+}
+
+.final-cta p {
+    color: rgba(255, 255, 255, 0.72) !important;
+    font-size: 1rem !important;
+    max-width: 480px !important;
+    margin-bottom: 28px !important;
+}
+
+.final-cta a.cta {
+    background: #d4af37 !important;
+    color: #000 !important;
+    border-radius: 4px !important;
+    font-family: ‘Syne’, sans-serif !important;
+    font-weight: 800 !important;
+    font-size: 0.8rem !important;
+    letter-spacing: 0.1em !important;
+    text-transform: uppercase !important;
+    padding: 14px 32px !important;
+    border: none !important;
+    display: inline-block !important;
+}
+
+/* ══════════════════════════════════════════════════════════════════════════
+FOOTER
+══════════════════════════════════════════════════════════════════════════ */
+.footer {
+    background: #111 !important;
+}
+
+.footer h4 {
+    color: #f9b700 !important;
+}
+
+.footer p {
+    color: rgba(255, 255, 255, 0.75) !important;
+}
+
+.footer li {
+    color: rgba(255, 255, 255, 0.7) !important;
+}
+
+.footer-summary {
+    color: rgba(255, 255, 255, 0.7) !important;
+}
+
+.footer-bottom {
+    color: rgba(255, 255, 255, 0.5) !important;
+}
+
+.footer-social a {
+    color: #d4af37 !important;
+}
+
+.footer-social a:hover {
+    color: #f9b700 !important;
+}
+
+.brand-footer strong {
+    color: #fff !important;
+}
+
+.newsletter-form input[type=“email”] {
+    background: rgba(255, 255, 255, 0.08) !important;
+    color: #fff !important;
+    border: 1px solid rgba(212, 175, 55, 0.4) !important;
+}
+
+.newsletter-form input::placeholder {
+    color: rgba(255, 255, 255, 0.4) !important;
+}
+
+.newsletter-form button {
+    background: #f9b700 !important;
+    color: #111 !important;
+}
+
+/* ══════════════════════════════════════════════════════════════════════════
+SCROLL ANIMATIONS
+══════════════════════════════════════════════════════════════════════════ */
+.fade,
+.fade-up {
+    opacity: 0;
+    transform: translateY(30px);
+    transition: opacity 0.75s ease, transform 0.75s ease;
+}
+
+.fade.show,
+.fade-up.show {
+    opacity: 1;
+    transform: translateY(0);
+}
+
+/* ══════════════════════════════════════════════════════════════════════════
+SCROLL TO TOP
+══════════════════════════════════════════════════════════════════════════ */
+.scroll-top-btn {
+    background: linear-gradient(135deg, #d4af37, #f0c93a) !important;
+    color: #000 !important;
+}
+
+/* ══════════════════════════════════════════════════════════════════════════
+MOBILE NAV
+══════════════════════════════════════════════════════════════════════════ */
+.menu-toggle {
+    display: none;
+    flex-direction: column;
+    gap: 5px;
+    background: none;
+    border: none;
+    cursor: pointer;
+    padding: 6px;
+    z-index: 1001;
+}
+
+.menu-toggle .bar {
+    display: block;
+    width: 26px;
+    height: 2px;
+    background: #1a1a1a;
+    border-radius: 2px;
+    transition: transform 0.3s, opacity 0.3s;
+}
+
+.menu-toggle.active .bar:nth-child(1) {
+    transform: translateY(7px) rotate(45deg);
+}
+
+.menu-toggle.active .bar:nth-child(2) {
+    opacity: 0;
+}
+
+.menu-toggle.active .bar:nth-child(3) {
+    transform: translateY(-7px) rotate(-45deg);
+}
+
+@media (max-width: 768px) {
+    .menu-toggle {
+        display: flex !important;
+    }
+
+    .nav {
+        display: none;
+        flex-direction: column;
+        position: fixed;
+        top: 0;
+        left: 0;
+        right: 0;
+        bottom: 0;
+        background: rgba(255, 253, 245, 0.98);
+        backdrop-filter: blur(20px);
+        justify-content: center;
+        align-items: center;
+        gap: 2.5rem;
+        z-index: 999;
+    }
+
+    .nav.nav-open {
+        display: flex !important;
+    }
+
+    .nav a {
+        font-size: 1.4rem !important;
+    }
+
+    .hero.about-hero .hero-content {
+        padding-left: 6vw !important;
+    }
+
+    .final-cta {
+        padding: 40px 24px !important;
+    }
+
+    .development-process {
+        margin: 30px 0 !important;
+    }
+
+
+}
